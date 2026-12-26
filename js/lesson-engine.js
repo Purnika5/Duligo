@@ -523,6 +523,11 @@ class LessonEngine {
    * Handle user clicking Check or Continue button
    */
   handleCheckOrContinue() {
+    // On the completion screen this button reads "Finish"
+    if (this.isLessonComplete) {
+      this.closeLesson();
+      return;
+    }
     if (!this.isAnswerChecked) {
       if (!this.selectedAnswer) return;
       this.evaluateAnswer();
@@ -660,10 +665,6 @@ class LessonEngine {
     this.checkBtn.textContent = 'Finish';
     this.checkBtn.className = 'btn-3d btn-green';
     this.skipBtn.style.display = 'none';
-
-    this.checkBtn.onclick = () => {
-      this.closeLesson();
-    };
   }
 
   /**
