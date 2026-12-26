@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curriculums>
+  <!-- ====================================================================
+       TELUGU CURRICULUM (తెలుగు) - 5 COMPREHENSIVE UNITS
+       ==================================================================== -->
+  <curriculum courseId="te">
+    <!-- Unit 1 -->
+    <unit id="te_u1" number="1" title="పరిచయం &amp; శుభాకాంక్షలు (Basics &amp; Greetings)" description="Learn essential greetings, polite courtesies, and personal introductions" color="#059669">
+      <guidebook>
+        <summary>Master fundamental Telugu greetings, introductions, and everyday respect words.</summary>
+        <tip title="గ్రీటింగ్స్ (Greetings)">
+          <text>"నమస్కారం" (Namaskaram) is the respectful Telugu greeting suitable for any time.</text>
+          <phrase target="నమస్కారం (Namaskaram)" native="Hello / Greetings" />
+          <phrase target="మీరు ఎలా ఉన్నారు? (Meeru ela unnaru?)" native="How are you? (Polite)" />
+          <phrase target="నేను బాగున్నాను (Nenu bagunnanu)" native="I am doing well" />
+          <phrase target="ధన్యవాదాలు (Dhanyavadalu)" native="Thank you" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="te_u1_l1" title="నమస్కారం &amp; పరిచయం" type="lesson" icon="hand" xp="15" questionsRef="te_basics_1" offset="offset-center" />
+        <node id="te_u1_l2" title="కుశల ప్రశ్నలు" type="lesson" icon="chat" xp="15" questionsRef="te_basics_2" offset="offset-left-1" />
+        <node id="te_u1_chest1" title="రత్నాల పెట్టె" type="chest" gems="30" xp="0" offset="offset-left-2" />
+        <node id="te_u1_l3" title="మర్యాద పూర్వక పదాలు" type="lesson" icon="star" xp="20" questionsRef="te_courtesy_1" offset="offset-center" />
+        <node id="te_u1_trophy" title="యూనిట్ 1 ట్రోఫీ" type="trophy" xp="35" questionsRef="te_trophy_1" offset="offset-right-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 2 -->
+    <unit id="te_u2" number="2" title="నిత్య సంభాషణలు &amp; కాలం (Daily Life &amp; Time)" description="Express your daily routine, ask questions, and tell time in Telugu" color="#2563eb">
+      <guidebook>
+        <summary>Talk about your day, time of day, and common activities.</summary>
+        <tip title="సమయం &amp; గడియారం (Time)">
+          <text>Use "సమయం ఎంత?" (Samayam entha?) to ask "What time is it?".</text>
+          <phrase target="సమయం ఎంత అయ్యింది? (Samayam entha ayyindi?)" native="What is the time?" />
+          <phrase target="ఇప్పుడు ఉదయం (Ippudu udayam)" native="It is morning now" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="te_u2_l1" title="రోజువారీ పనులు" type="lesson" icon="calendar" xp="20" questionsRef="te_daily_1" offset="offset-center" />
+        <node id="te_u2_chest1" title="బంగారు పెట్టె" type="chest" gems="35" xp="0" offset="offset-right-1" />
+        <node id="te_u2_l2" title="సమయం &amp; సంఖ్యలు" type="lesson" icon="clock" xp="20" questionsRef="te_time_1" offset="offset-center" />
+        <node id="te_u2_trophy" title="యూనిట్ 2 ట్రోఫీ" type="trophy" xp="40" questionsRef="te_trophy_2" offset="offset-left-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 3 -->
+    <unit id="te_u3" number="3" title="ఆహారం &amp; భోజనం (Food, Dining &amp; Markets)" description="Order food in restaurants, buy groceries, and name delicious Telugu dishes" color="#f59e0b">
+      <guidebook>
+        <summary>Learn dining etiquette, ordering food, and common Telugu culinary terms.</summary>
+        <tip title="భోజనం (Food &amp; Dining)">
+          <text>In Telugu, "నాకు ... కావాలి" means "I want ...".</text>
+          <phrase target="నాకు మంచి నీళ్లు కావాలి (Naaku manchi neellu kaavali)" native="I want drinking water" />
+          <phrase target="భోజనం చాలా రుచిగా ఉంది (Bhojanam chala ruchiga undi)" native="The meal is very delicious" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="te_u3_l1" title="ఆహారం &amp; నీరు" type="lesson" icon="coffee" xp="20" questionsRef="te_food_1" offset="offset-center" />
+        <node id="te_u3_chest1" title="ట్రెజర్ బాక్స్" type="chest" gems="40" xp="0" offset="offset-left-1" />
+        <node id="te_u3_l2" title="హోటల్ &amp; ఆర్డరింగ్" type="lesson" icon="apple" xp="25" questionsRef="te_food_2" offset="offset-center" />
+        <node id="te_u3_trophy" title="యూనిట్ 3 ట్రోఫీ" type="trophy" xp="45" questionsRef="te_trophy_3" offset="offset-right-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 4 -->
+    <unit id="te_u4" number="4" title="నగర ప్రయాణం &amp; స్థలాలు (City Travel &amp; Directions)" description="Navigate public transit, hail cabs, and ask for directions" color="#8b5cf6">
+      <guidebook>
+        <summary>Navigate Telugu cities and towns with ease.</summary>
+        <tip title="దిక్కులు &amp; స్థలాలు (Directions)">
+          <text>Use "ఎక్కడ ఉంది?" (Ekkada undi?) for asking location.</text>
+          <phrase target="బస్ స్టాండ్ ఎక్కడ ఉంది? (Bus stand ekkada undi?)" native="Where is the bus stand?" />
+          <phrase target="నేరుగా వెళ్ళండి (Neeruga vellandi)" native="Go straight ahead" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="te_u4_l1" title="దిక్కులు &amp; స్థలాలు" type="lesson" icon="compass" xp="25" questionsRef="te_travel_1" offset="offset-center" />
+        <node id="te_u4_chest1" title="ట్రావెల్ గిఫ్ట్" type="chest" gems="40" xp="0" offset="offset-right-1" />
+        <node id="te_u4_l2" title="రవాణా &amp; టికెట్లు" type="lesson" icon="plane" xp="25" questionsRef="te_travel_2" offset="offset-center" />
+        <node id="te_u4_trophy" title="యూనిట్ 4 ట్రోఫీ" type="trophy" xp="50" questionsRef="te_trophy_4" offset="offset-left-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 5 -->
+    <unit id="te_u5" number="5" title="కుటుంబం &amp; బంధుత్వాలు (Family &amp; Relationships)" description="Talk about family members, celebrations, and cultural festivals" color="#ec4899">
+      <guidebook>
+        <summary>Learn Telugu relations, family bonds, and festival greetings.</summary>
+        <tip title="బంధుత్వాలు (Family Terms)">
+          <text>Family relations in Telugu have distinct affectionate titles.</text>
+          <phrase target="అమ్మ మరియు నాన్న (Amma mariyu Naanna)" native="Mother and Father" />
+          <phrase target="అన్నయ్య, తమ్ముడు (Annayya, Thammudu)" native="Elder brother, Younger brother" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="te_u5_l1" title="కుటుంబ సభ్యులు" type="lesson" icon="people" xp="25" questionsRef="te_family_1" offset="offset-center" />
+        <node id="te_u5_chest1" title="మాస్టరీ చెస్ట్" type="chest" gems="50" xp="0" offset="offset-left-1" />
+        <node id="te_u5_trophy" title="తెలుగు మాస్టరీ ట్రోఫీ" type="trophy" xp="60" questionsRef="te_trophy_5" offset="offset-center" />
+      </nodes>
+    </unit>
+  </curriculum>
+
+  <!-- ====================================================================
+       ENGLISH CURRICULUM - 5 COMPREHENSIVE UNITS
+       ==================================================================== -->
+  <curriculum courseId="en">
+    <!-- Unit 1 -->
+    <unit id="en_u1" number="1" title="Greetings &amp; Everyday Social Talk" description="Master basic introductions, casual greetings, and polite requests" color="#2563eb">
+      <guidebook>
+        <summary>Learn natural everyday English spoken across global settings.</summary>
+        <tip title="Introductions">
+          <text>Use 'Nice to meet you' when meeting someone for the first time.</text>
+          <phrase target="Hello, my name is Alex. Nice to meet you!" native="Polite introduction" />
+          <phrase target="How are you doing today?" native="Inquiring about wellbeing" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="en_u1_l1" title="Hello &amp; Names" type="lesson" icon="hand" xp="15" questionsRef="en_basics_1" offset="offset-center" />
+        <node id="en_u1_l2" title="Polite Questions" type="lesson" icon="chat" xp="15" questionsRef="en_basics_2" offset="offset-left-1" />
+        <node id="en_u1_chest1" title="Silver Chest" type="chest" gems="25" xp="0" offset="offset-left-2" />
+        <node id="en_u1_l3" title="Daily Courtesy" type="lesson" icon="star" xp="20" questionsRef="en_courtesy_1" offset="offset-center" />
+        <node id="en_u1_trophy" title="Unit 1 Trophy" type="trophy" xp="35" questionsRef="en_trophy_1" offset="offset-right-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 2 -->
+    <unit id="en_u2" number="2" title="Café, Dining &amp; Table Orders" description="Order meals, beverages, and handle restaurant conversations" color="#059669">
+      <guidebook>
+        <summary>Order at coffee shops, bakeries, and fine restaurants with confidence.</summary>
+        <tip title="Ordering Politely">
+          <text>Use 'I would like' instead of 'I want' for polite dining.</text>
+          <phrase target="Could we have the menu, please?" native="Requesting menu" />
+          <phrase target="I would like a cappuccino and croissant" native="Ordering drinks and pastry" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="en_u2_l1" title="Café Drinks" type="lesson" icon="coffee" xp="20" questionsRef="en_cafe_1" offset="offset-center" />
+        <node id="en_u2_chest1" title="Gold Chest" type="chest" gems="30" xp="0" offset="offset-right-1" />
+        <node id="en_u2_l2" title="Restaurant Dinner" type="lesson" icon="apple" xp="20" questionsRef="en_dinner_1" offset="offset-center" />
+        <node id="en_u2_trophy" title="Unit 2 Trophy" type="trophy" xp="40" questionsRef="en_trophy_2" offset="offset-left-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 3 -->
+    <unit id="en_u3" number="3" title="Workplace, Office &amp; Career English" description="Communicate professionally in meetings, emails, and job interviews" color="#6366f1">
+      <guidebook>
+        <summary>Professional vocabulary for international workplaces.</summary>
+        <tip title="Professional Communication">
+          <text>Clear, structured phrasing is valued in business English.</text>
+          <phrase target="Let us schedule a follow-up meeting" native="Setting an appointment" />
+          <phrase target="I am excited about this project" native="Expressing enthusiasm" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="en_u3_l1" title="Office Talk" type="lesson" icon="briefcase" xp="25" questionsRef="en_work_1" offset="offset-center" />
+        <node id="en_u3_chest1" title="Executive Chest" type="chest" gems="40" xp="0" offset="offset-left-1" />
+        <node id="en_u3_trophy" title="Unit 3 Trophy" type="trophy" xp="50" questionsRef="en_trophy_3" offset="offset-right-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 4 -->
+    <unit id="en_u4" number="4" title="Travel, Hotels &amp; Airports" description="Navigate international airports, hotel check-ins, and city transit" color="#f59e0b">
+      <guidebook>
+        <summary>Essential travel vocabulary for globe-trotting.</summary>
+        <tip title="Hotel Check-in">
+          <text>State your reservation name clearly at the front desk.</text>
+          <phrase target="I have a reservation under the name Purnika" native="Hotel check-in" />
+          <phrase target="Which gate does this flight depart from?" native="Airport navigation" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="en_u4_l1" title="Airport Navigation" type="lesson" icon="plane" xp="25" questionsRef="en_travel_1" offset="offset-center" />
+        <node id="en_u4_trophy" title="Unit 4 Trophy" type="trophy" xp="50" questionsRef="en_trophy_4" offset="offset-left-1" />
+      </nodes>
+    </unit>
+
+    <!-- Unit 5 -->
+    <unit id="en_u5" number="5" title="Idioms &amp; Natural Fluency" description="Master popular English idioms, phrasal verbs, and expressive nuance" color="#ec4899">
+      <guidebook>
+        <summary>Sound like a native speaker with common idiomatic expressions.</summary>
+        <tip title="Idiomatic Expressions">
+          <text>'Piece of cake' means very easy, and 'break a leg' means good luck.</text>
+          <phrase target="That test was a piece of cake!" native="It was very easy" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="en_u5_l1" title="Common Idioms" type="lesson" icon="star" xp="30" questionsRef="en_idioms_1" offset="offset-center" />
+        <node id="en_u5_trophy" title="English Mastery Trophy" type="trophy" xp="60" questionsRef="en_trophy_5" offset="offset-center" />
+      </nodes>
+    </unit>
+  </curriculum>
+
+  <!-- ====================================================================
+       SPANISH CURRICULUM
+       ==================================================================== -->
+  <curriculum courseId="es">
+    <unit id="u1" number="1" title="Order Food &amp; Drinks" description="Learn essential greetings, introduce yourself, and order in a café" color="#059669">
+      <guidebook>
+        <summary>Master basic Spanish greetings and how to politely order drinks and food.</summary>
+        <tip title="Saying Hello">
+          <phrase target="¡Hola, buenos días!" native="Hello, good morning!" />
+          <phrase target="Mucho gusto" native="Nice to meet you" />
+        </tip>
+      </guidebook>
+      <nodes>
+        <node id="u1_l1" title="Basics &amp; Greetings" type="lesson" icon="hand" xp="15" questionsRef="basics_1" offset="offset-center" />
+        <node id="u1_l2" title="Café &amp; Drinks" type="lesson" icon="coffee" xp="15" questionsRef="cafe_1" offset="offset-left-1" />
+        <node id="u1_chest1" title="Mystery Chest" type="chest" gems="25" xp="0" offset="offset-left-2" />
+        <node id="u1_l3" title="People &amp; Pronouns" type="lesson" icon="person" xp="20" questionsRef="people_1" offset="offset-center" />
+        <node id="u1_trophy" title="Unit 1 Trophy" type="trophy" xp="30" questionsRef="unit1_review" offset="offset-right-1" />
+      </nodes>
+    </unit>
+  </curriculum>
+</curriculums>

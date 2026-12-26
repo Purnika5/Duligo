@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<leaderboards currentLeague="Bronze">
+  <leagues>
+    <league id="bronze" name="Bronze League" color="#cd7f32" icon="🥉" minXp="0" />
+    <league id="silver" name="Silver League" color="#a0a0a0" icon="🥈" minXp="250" />
+    <league id="gold" name="Gold League" color="#ffc800" icon="🥇" minXp="500" />
+    <league id="sapphire" name="Sapphire League" color="#1cb0f6" icon="💎" minXp="800" />
+    <league id="ruby" name="Ruby League" color="#ff4b4b" icon="♦️" minXp="1200" />
+    <league id="diamond" name="Diamond League" color="#ce82ff" icon="👑" minXp="2000" />
+  </leagues>
+
+  <competitors league="Bronze">
+    <user rank="1" name="Elena Ramos" avatar="👩‍🎨" xp="480" status="promoted" country="🇲🇽" />
+    <user rank="2" name="Marco Bianchi" avatar="👨‍🍳" xp="435" status="promoted" country="🇮🇹" />
+    <user rank="3" name="Kenji Sato" avatar="🥋" xp="390" status="promoted" country="🇯🇵" />
+    <user rank="4" name="Sophie Dupont" avatar="👩‍🌾" xp="360" status="promoted" country="🇫🇷" />
+    <user rank="5" name="Liam Walker" avatar="🧑‍🚀" xp="345" status="promoted" country="🇬🇧" />
+    <user rank="6" name="Ananya Patel" avatar="👩‍💻" xp="320" status="promoted" country="🇮🇳" />
+    <user rank="7" name="Lucas Schmidt" avatar="🧗" xp="295" status="promoted" country="🇩🇪" />
+    <!-- Promotion Line (Top 7) -->
+    <user rank="8" name="Fatima Zahra" avatar="👩‍🏫" xp="270" status="safe" country="🇲🇦" />
+    <user rank="9" name="Carlos Silva" avatar="⚽" xp="250" status="safe" country="🇧🇷" />
+    <user rank="10" name="You (Duligo Learner)" avatar="🦉" xp="180" isCurrentUser="true" status="safe" country="🌐" />
+    <user rank="11" name="Chloe Dubois" avatar="💃" xp="165" status="safe" country="🇨🇦" />
+    <user rank="12" name="David Kim" avatar="🎧" xp="150" status="safe" country="🇰🇷" />
+    <user rank="13" name="Amara Okafor" avatar="🎤" xp="140" status="safe" country="🇳🇬" />
+    <user rank="14" name="Alejandro Gomez" avatar="🏄" xp="125" status="safe" country="🇪🇸" />
+    <user rank="15" name="Mia Lindqvist" avatar="⛷️" xp="110" status="safe" country="🇸🇪" />
+    <user rank="16" name="Oliver Hansen" avatar="🚴" xp="95" status="safe" country="🇩🇰" />
+    <user rank="17" name="Maya Lin" avatar="🎨" xp="80" status="safe" country="🇸🇬" />
+    <!-- Demotion Line (Bottom 5) -->
+    <user rank="18" name="Noah Becker" avatar="🎮" xp="65" status="demoted" country="🇦🇹" />
+    <user rank="19" name="Zoe Martin" avatar="🎸" xp="50" status="demoted" country="🇳🇿" />
+    <user rank="20" name="Leo Fontaine" avatar="🏊" xp="35" status="demoted" country="🇨🇭" />
+    <user rank="21" name="Nadia Rossi" avatar="🎻" xp="20" status="demoted" country="🇮🇹" />
+    <user rank="22" name="Tariq Al-Mansoor" avatar="🐎" xp="10" status="demoted" country="🇦🇪" />
+  </competitors>
+</leaderboards>

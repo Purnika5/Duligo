@@ -1,0 +1,288 @@
+/* ==========================================================================
+   DULIGO - Professional Learning Path & Curriculum Milestones
+   Executive Unit Banners, Accessible Track Nodes & Popovers
+   ========================================================================== */
+
+.learning-path-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   "Continue Learning" Jump Card
+   -------------------------------------------------------------------------- */
+.continue-learning-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: var(--shadow-elevation);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="light"] .continue-learning-card {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+}
+
+.continue-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 2;
+}
+
+.continue-badge {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  width: fit-content;
+}
+
+.continue-title {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.continue-desc {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.continue-action-btn {
+  background-color: #ffffff;
+  color: #065f46;
+  font-weight: 800;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+  border: none;
+  flex-shrink: 0;
+}
+.continue-action-btn:hover {
+  background-color: #f8fafc;
+}
+
+/* --------------------------------------------------------------------------
+   Unit Section & Banner
+   -------------------------------------------------------------------------- */
+.unit-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.unit-banner {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  padding: 18px 22px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 10px;
+  z-index: 40;
+}
+
+.unit-banner-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.unit-number-tag {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  opacity: 0.9;
+}
+
+.unit-title-text {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+
+.unit-desc-text {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+.unit-guidebook-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+.unit-guidebook-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Interconnected Learning Track Nodes (All 100% Unlocked)
+   -------------------------------------------------------------------------- */
+.path-nodes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  padding: 12px 0 28px 0;
+  position: relative;
+}
+
+.node-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+}
+
+/* Gentle undulating offsets */
+.offset-center { transform: translateX(0); }
+.offset-left-1 { transform: translateX(-35px); }
+.offset-left-2 { transform: translateX(-60px); }
+.offset-right-1 { transform: translateX(35px); }
+.offset-right-2 { transform: translateX(60px); }
+
+/* The circular milestone node button */
+.node-circle-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: 2px solid var(--border-subtle);
+  background-color: var(--bg-card);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+}
+
+.node-circle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px -2px rgba(0, 0, 0, 0.12);
+}
+
+.node-circle-btn:active {
+  transform: translateY(1px);
+}
+
+/* Completed Node */
+.node-circle-btn.node-completed {
+  background-color: var(--green-light);
+  border-color: var(--green);
+  color: var(--green-dark);
+}
+
+/* Active / Ready Node (All unlocked!) */
+.node-circle-btn.node-open {
+  background-color: var(--bg-card);
+  border-color: var(--green);
+  color: var(--green-dark);
+}
+
+.node-circle-btn.node-open:hover {
+  border-color: var(--green-dark);
+  background-color: var(--green-light);
+}
+
+/* Chest Node */
+.node-circle-btn.node-chest {
+  background-color: var(--blue-light);
+  border-color: var(--blue);
+  color: var(--blue-dark);
+}
+
+.node-circle-btn.node-chest.chest-opened {
+  background-color: var(--bg-secondary);
+  border-color: var(--border-subtle);
+  opacity: 0.6;
+}
+
+/* Trophy Node */
+.node-circle-btn.node-trophy {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border-color: #f59e0b;
+  color: #d97706;
+}
+
+/* --------------------------------------------------------------------------
+   Node Tooltip Popover
+   -------------------------------------------------------------------------- */
+.node-popover {
+  position: absolute;
+  bottom: 76px;
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px 18px;
+  box-shadow: var(--shadow-elevation);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 60;
+  width: 240px;
+  animation: popIn 0.15s ease-out;
+}
+
+.node-popover::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 8px 8px 0 8px;
+  border-style: solid;
+  border-color: var(--bg-card) transparent transparent transparent;
+}
+
+.popover-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.popover-subtitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.popover-btn {
+  width: 100%;
+}

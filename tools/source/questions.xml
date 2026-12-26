@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<questions>
+  <!-- ====================================================================
+       TELUGU QUESTIONS (తెలుగు)
+       ==================================================================== -->
+  <group id="te_basics_1">
+    <item type="multiple-choice" id="te_1_1">
+      <prompt>What is the traditional Telugu greeting meaning "Hello"?</prompt>
+      <speechText>నమస్కారం</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="నమస్కారం (Namaskaram)" icon="🙏" isCorrect="true" />
+        <option id="o2" text="వీడ్కోలు (Veedkolu)" icon="👋" />
+        <option id="o3" text="ధన్యవాదాలు (Dhanyavadalu)" icon="✨" />
+        <option id="o4" text="దయచేసి (Dayachesi)" icon="🌸" />
+      </options>
+      <explanation>"నమస్కారం" (Namaskaram) is the standard respectful Telugu greeting.</explanation>
+    </item>
+
+    <item type="word-order" id="te_1_2">
+      <prompt>Arrange in Telugu: "I am fine"</prompt>
+      <targetText>I am doing well / fine</targetText>
+      <speechText>నేను బాగున్నాను</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>నేను బాగున్నాను</correctAnswer>
+      <words>
+        <word>బాగున్నాను</word>
+        <word>నేను</word>
+        <word>మీరు</word>
+        <word>ఎలా</word>
+      </words>
+      <explanation>"నేను" = I, "బాగున్నాను" = am fine.</explanation>
+    </item>
+
+    <item type="matching-pairs" id="te_1_3">
+      <prompt>Match the Telugu and English pairs:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="ధన్యవాదాలు" right="Thank you" />
+        <pair left="నమస్కారం" right="Hello" />
+        <pair left="దయచేసి" right="Please" />
+        <pair left="మిత్రుడు" right="Friend" />
+      </pairs>
+      <explanation>చాలా బాగుంది! (Great job!) Fundamental courtesy words mastered.</explanation>
+    </item>
+
+    <item type="listening" id="te_1_4">
+      <prompt>Listen and choose what you hear:</prompt>
+      <speechText>ధన్యవాదాలు, మిత్రమా</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>ధన్యవాదాలు, మిత్రమా</correctAnswer>
+      <options>
+        <option text="ధన్యవాదాలు, మిత్రమా" isCorrect="true" />
+        <option text="శుభోదయం, మిత్రమా" />
+        <option text="నమస్కారం, గురువుగారు" />
+      </options>
+      <explanation>"ధన్యవాదాలు, మిత్రమా" means "Thank you, friend".</explanation>
+    </item>
+  </group>
+
+  <group id="te_basics_2">
+    <item type="multiple-choice" id="te_2_1">
+      <prompt>What does "శుభోదయం" (Shubhodhayam) mean?</prompt>
+      <speechText>శుభోదయం</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="Good Morning" icon="🌅" isCorrect="true" />
+        <option id="o2" text="Good Night" icon="🌙" />
+        <option id="o3" text="Good Afternoon" icon="☀️" />
+      </options>
+      <explanation>"శుభోదయం" means "Good morning" in Telugu.</explanation>
+    </item>
+
+    <item type="word-order" id="te_2_2">
+      <prompt>Translate to Telugu: "How are you?"</prompt>
+      <targetText>How are you?</targetText>
+      <speechText>మీరు ఎలా ఉన్నారు</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>మీరు ఎలా ఉన్నారు</correctAnswer>
+      <words>
+        <word>ఎలా</word>
+        <word>మీరు</word>
+        <word>ఉన్నారు</word>
+        <word>నేను</word>
+      </words>
+      <explanation>"మీరు ఎలా ఉన్నారు" is the polite formal way to ask "How are you?".</explanation>
+    </item>
+
+    <item type="matching-pairs" id="te_2_3">
+      <prompt>Match everyday words:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="నీళ్లు" right="Water" />
+        <pair left="అన్నం" right="Rice / Food" />
+        <pair left="పాలు" right="Milk" />
+        <pair left="టీ" right="Tea" />
+      </pairs>
+      <explanation>Everyday dining essentials mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="te_courtesy_1">
+    <item type="multiple-choice" id="te_c_1">
+      <prompt>How do you say "Please" respectfully in Telugu?</prompt>
+      <speechText>దయచేసి</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="దయచేసి (Dayachesi)" icon="🙏" isCorrect="true" />
+        <option id="o2" text="ధన్యవాదాలు (Dhanyavadalu)" icon="✨" />
+        <option id="o3" text="రావద్దు (Raavaddu)" icon="⛔" />
+      </options>
+      <explanation>"దయచేసి" (Dayachesi) means "Please".</explanation>
+    </item>
+    <item type="matching-pairs" id="te_c_2">
+      <prompt>Match courtesy expressions:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="క్షమించండి" right="Excuse me / Sorry" />
+        <pair left="సంతోషం" right="Happy / Pleasure" />
+        <pair left="స్వాగతం" right="Welcome" />
+        <pair left="మళ్ళీ కలుద్దాం" right="See you again" />
+      </pairs>
+      <explanation>Superb polite conversational Telugu mastery!</explanation>
+    </item>
+  </group>
+
+  <group id="te_food_1">
+    <item type="multiple-choice" id="te_f_1">
+      <prompt>Which one of these is "Water" in Telugu?</prompt>
+      <speechText>నీళ్లు</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="నీళ్లు (Neellu)" icon="💧" isCorrect="true" />
+        <option id="o2" text="పాలు (Paalu)" icon="🥛" />
+        <option id="o3" text="టీ (Tea)" icon="🍵" />
+        <option id="o4" text="అన్నం (Annam)" icon="🍚" />
+      </options>
+      <explanation>"నీళ్లు" (Neellu) means water in Telugu.</explanation>
+    </item>
+    <item type="word-order" id="te_f_2">
+      <prompt>Translate: "I want water please"</prompt>
+      <targetText>I want water</targetText>
+      <speechText>నాకు నీళ్లు కావాలి</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>నాకు నీళ్లు కావాలి</correctAnswer>
+      <words>
+        <word>నీళ్లు</word>
+        <word>నాకు</word>
+        <word>కావాలి</word>
+        <word>వద్దు</word>
+      </words>
+      <explanation>"నాకు" = To me / I, "నీళ్లు" = water, "కావాలి" = want.</explanation>
+    </item>
+  </group>
+
+  <group id="te_travel_1">
+    <item type="multiple-choice" id="te_t_1">
+      <prompt>How do you ask "Where is the bus stand?" in Telugu?</prompt>
+      <speechText>బస్ స్టాండ్ ఎక్కడ ఉంది?</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="బస్ స్టాండ్ ఎక్కడ ఉంది?" icon="🚌" isCorrect="true" />
+        <option id="o2" text="బస్సు ఎప్పుడు వస్తుంది?" icon="⏱️" />
+        <option id="o3" text="టికెట్ ఎంత?" icon="🎫" />
+      </options>
+      <explanation>"ఎక్కడ ఉంది?" (Ekkada undi?) means "Where is it?".</explanation>
+    </item>
+    <item type="matching-pairs" id="te_t_2">
+      <prompt>Match direction words:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="ఇక్కడ" right="Here" />
+        <pair left="అక్కడ" right="There" />
+        <pair left="కుడివైపు" right="Right side" />
+        <pair left="ఎడమవైపు" right="Left side" />
+      </pairs>
+      <explanation>Telugu navigation directions mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="te_family_1">
+    <item type="multiple-choice" id="te_fam_1">
+      <prompt>What is "Father" in Telugu?</prompt>
+      <speechText>నాన్న</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option id="o1" text="నాన్న (Naanna)" icon="👨" isCorrect="true" />
+        <option id="o2" text="అమ్మ (Amma)" icon="👩" />
+        <option id="o3" text="అక్క (Akka)" icon="👧" />
+      </options>
+      <explanation>"నాన్న" (Naanna) translates to Father.</explanation>
+    </item>
+    <item type="matching-pairs" id="te_fam_2">
+      <prompt>Match family relations:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="అమ్మ" right="Mother" />
+        <pair left="నాన్న" right="Father" />
+        <pair left="అన్నయ్య" right="Elder Brother" />
+        <pair left="చెల్లెలు" right="Younger Sister" />
+      </pairs>
+      <explanation>Loving Telugu family vocabulary mastered!</explanation>
+    </item>
+  </group>
+
+  <!-- ====================================================================
+       ENGLISH QUESTIONS
+       ==================================================================== -->
+  <group id="en_basics_1">
+    <item type="multiple-choice" id="en_1_1">
+      <prompt>Which of these is the most common polite greeting?</prompt>
+      <speechText>Hello, nice to meet you</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option id="o1" text="Hello, nice to meet you" icon="🤝" isCorrect="true" />
+        <option id="o2" text="Goodbye, see you" icon="👋" />
+        <option id="o3" text="Sorry, excuse me" icon="🙇" />
+      </options>
+      <explanation>"Hello, nice to meet you" is the standard welcoming introduction in English.</explanation>
+    </item>
+
+    <item type="word-order" id="en_1_2">
+      <prompt>Assemble this sentence in English:</prompt>
+      <targetText>A polite introduction</targetText>
+      <speechText>My name is Alex and I love learning</speechText>
+      <speechLang>en-US</speechLang>
+      <correctAnswer>My name is Alex and I love learning</correctAnswer>
+      <words>
+        <word>name</word>
+        <word>My</word>
+        <word>is</word>
+        <word>Alex</word>
+        <word>and</word>
+        <word>I</word>
+        <word>love</word>
+        <word>learning</word>
+      </words>
+      <explanation>Subject + Verb + Object natural sentence ordering.</explanation>
+    </item>
+
+    <item type="matching-pairs" id="en_1_3">
+      <prompt>Match the English greetings and situations:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Good morning" right="Before 12:00 PM" />
+        <pair left="Good afternoon" right="12:00 PM to 6:00 PM" />
+        <pair left="Good evening" right="After 6:00 PM" />
+        <pair left="Good night" right="Before going to sleep" />
+      </pairs>
+      <explanation>Accurate time-based English greetings!</explanation>
+    </item>
+  </group>
+
+  <group id="en_cafe_1">
+    <item type="multiple-choice" id="en_c_1">
+      <prompt>How do you order a hot drink politely in a café?</prompt>
+      <speechText>I would like a coffee, please</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option id="o1" text="I would like a coffee, please" icon="☕" isCorrect="true" />
+        <option id="o2" text="Give me coffee now" icon="😠" />
+        <option id="o3" text="Where is the coffee shop?" icon="📍" />
+      </options>
+      <explanation>"I would like... please" is the standard polite phrasing.</explanation>
+    </item>
+
+    <item type="word-order" id="en_c_2">
+      <prompt>Assemble the order:</prompt>
+      <targetText>Can I have a table for two?</targetText>
+      <speechText>Can I have a table for two please</speechText>
+      <speechLang>en-US</speechLang>
+      <correctAnswer>Can I have a table for two please</correctAnswer>
+      <words>
+        <word>I</word>
+        <word>Can</word>
+        <word>have</word>
+        <word>a</word>
+        <word>table</word>
+        <word>for</word>
+        <word>two</word>
+        <word>please</word>
+      </words>
+      <explanation>Polite restaurant reservation phrase.</explanation>
+    </item>
+  </group>
+
+  <group id="en_work_1">
+    <item type="multiple-choice" id="en_w_1">
+      <prompt>In an office meeting, what does "Let's touch base next week" mean?</prompt>
+      <speechText>Let's touch base next week</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option id="o1" text="Let's briefly talk and update each other" icon="📅" isCorrect="true" />
+        <option id="o2" text="Let's cancel the project" icon="❌" />
+        <option id="o3" text="Let's play baseball" icon="⚾" />
+      </options>
+      <explanation>"Touch base" is a common professional idiom meaning to briefly connect or check in.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_w_2">
+      <prompt>Match office vocabulary:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Agenda" right="Meeting schedule" />
+        <pair left="Deadline" right="Due date" />
+        <pair left="Feedback" right="Constructive review" />
+        <pair left="Colleague" right="Coworker" />
+      </pairs>
+      <explanation>Workplace communication vocabulary mastered!</explanation>
+    </item>
+  </group>
+
+  <!-- ====================================================================
+       SPANISH QUESTIONS
+       ==================================================================== -->
+  <group id="basics_1">
+    <item type="multiple-choice" id="b1_1">
+      <prompt>Which one of these is "coffee"?</prompt>
+      <speechText>El café</speechText>
+      <speechLang>es-ES</speechLang>
+      <options>
+        <option id="o1" text="el café" icon="☕" isCorrect="true" />
+        <option id="o2" text="el té" icon="🍵" />
+        <option id="o3" text="el agua" icon="💧" />
+      </options>
+      <explanation>"El café" translates to "the coffee".</explanation>
+    </item>
+
+    <item type="word-order" id="b1_2">
+      <prompt>Write this in Spanish:</prompt>
+      <targetText>Hello, nice to meet you</targetText>
+      <speechText>Hola mucho gusto</speechText>
+      <speechLang>es-ES</speechLang>
+      <correctAnswer>Hola mucho gusto</correctAnswer>
+      <words>
+        <word>mucho</word>
+        <word>Hola</word>
+        <word>gusto</word>
+        <word>gracias</word>
+      </words>
+      <explanation>"Mucho gusto" means "Pleased / nice to meet you".</explanation>
+    </item>
+
+    <item type="matching-pairs" id="b1_3">
+      <prompt>Match the vocabulary pairs:</prompt>
+      <speechLang>es-ES</speechLang>
+      <pairs>
+        <pair left="El hombre" right="The man" />
+        <pair left="La mujer" right="The woman" />
+        <pair left="El agua" right="The water" />
+        <pair left="El pan" right="The bread" />
+      </pairs>
+      <explanation>Great job matching Spanish nouns and articles!</explanation>
+    </item>
+  </group>
+
+  <group id="practice_hearts">
+    <item type="multiple-choice" id="pr_1">
+      <prompt>What is "Good evening" in Spanish?</prompt>
+      <speechText>Buenas noches</speechText>
+      <speechLang>es-ES</speechLang>
+      <options>
+        <option id="o1" text="Buenas noches" isCorrect="true" />
+        <option id="o2" text="Buenos días" />
+        <option id="o3" text="Hasta luego" />
+      </options>
+      <explanation>"Buenas noches" means Good evening or Good night.</explanation>
+    </item>
+
+    <item type="matching-pairs" id="pr_2">
+      <prompt>Match to restore your hearts:</prompt>
+      <speechLang>es-ES</speechLang>
+      <pairs>
+        <pair left="El sol" right="The sun" />
+        <pair left="La luna" right="The moon" />
+        <pair left="El cielo" right="The sky" />
+        <pair left="La estrella" right="The star" />
+      </pairs>
+      <explanation>Hearts restored! Practice keeps your streak alive.</explanation>
+    </item>
+  </group>
+
+  <!-- ====================================================================
+       TELUGU ADDITIONAL UNIT QUESTIONS
+       ==================================================================== -->
+  <group id="te_trophy_1">
+    <item type="multiple-choice" id="te_tr1_1">
+      <prompt>Choose the polite greeting to say "How are you?" in Telugu:</prompt>
+      <speechText>మీరు ఎలా ఉన్నారు?</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="మీరు ఎలా ఉన్నారు? (Meeru ela unnaru?)" isCorrect="true" />
+        <option text="నీ పేరు ఏమిటి? (Nee peru emiti?)" />
+        <option text="నేను బాగున్నాను (Nenu bagunnanu)" />
+      </options>
+      <explanation>"మీరు ఎలా ఉన్నారు?" is the polite formal inquiry.</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tr1_2">
+      <prompt>Unit 1 Milestone Review Match:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="నమస్కారం" right="Hello" />
+        <pair left="ధన్యవాదాలు" right="Thank you" />
+        <pair left="దయచేసి" right="Please" />
+        <pair left="బాగున్నాను" right="I am well" />
+      </pairs>
+      <explanation>Unit 1 Trophy earned! Congratulations!</explanation>
+    </item>
+  </group>
+
+  <group id="te_daily_1">
+    <item type="multiple-choice" id="te_d1_1">
+      <prompt>What is "Morning" in Telugu?</prompt>
+      <speechText>ఉదయం</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="ఉదయం (Udayam)" isCorrect="true" />
+        <option text="రాత్రి (Raathri)" />
+        <option text="సాయంత్రం (Saayanthram)" />
+      </options>
+      <explanation>"ఉదయం" (Udayam) means morning.</explanation>
+    </item>
+    <item type="word-order" id="te_d1_2">
+      <prompt>Translate: "Now it is morning"</prompt>
+      <targetText>Now it is morning</targetText>
+      <speechText>ఇప్పుడు ఉదయం</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>ఇప్పుడు ఉదయం</correctAnswer>
+      <words>
+        <word>ఉదయం</word>
+        <word>ఇప్పుడు</word>
+        <word>రాత్రి</word>
+        <word>కాల్చే</word>
+      </words>
+      <explanation>"ఇప్పుడు" = Now, "ఉదయం" = morning.</explanation>
+    </item>
+  </group>
+
+  <group id="te_time_1">
+    <item type="multiple-choice" id="te_tm1_1">
+      <prompt>How do you ask "What is the time?" in Telugu?</prompt>
+      <speechText>సమయం ఎంత?</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="సమయం ఎంత? (Samayam entha?)" isCorrect="true" />
+        <option text="ఎక్కడ ఉంది? (Ekkada undi?)" />
+        <option text="ఎవరు మీరు? (Evaru meeru?)" />
+      </options>
+      <explanation>"సమయం ఎంత?" (Samayam entha?) asks for the current time.</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tm1_2">
+      <prompt>Match time words in Telugu:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="గడియారం" right="Clock / Watch" />
+        <pair left="సమయం" right="Time" />
+        <pair left="రోజు" right="Day" />
+        <pair left="రాత్రి" right="Night" />
+      </pairs>
+      <explanation>Superb time concepts mastery!</explanation>
+    </item>
+  </group>
+
+  <group id="te_trophy_2">
+    <item type="multiple-choice" id="te_tr2_1">
+      <prompt>What does "శుభరాత్రి" (Shubharaathri) mean?</prompt>
+      <speechText>శుభరాత్రి</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="Good Night" isCorrect="true" />
+        <option text="Good Morning" />
+        <option text="Good Afternoon" />
+      </options>
+      <explanation>"శుభరాత్రి" translates to "Good Night".</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tr2_2">
+      <prompt>Unit 2 Review Match:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="ఉదయం" right="Morning" />
+        <pair left="మధ్యాహ్నం" right="Afternoon" />
+        <pair left="సాయంత్రం" right="Evening" />
+        <pair left="రాత్రి" right="Night" />
+      </pairs>
+      <explanation>Unit 2 Trophy unlocked!</explanation>
+    </item>
+  </group>
+
+  <group id="te_food_2">
+    <item type="multiple-choice" id="te_f2_1">
+      <prompt>How do you say "The food is very tasty" in Telugu?</prompt>
+      <speechText>భోజనం చాలా బాగుంది</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="భోజనం చాలా బాగుంది (Bhojanam chala bagundi)" isCorrect="true" />
+        <option text="నాకు వద్దు (Naaku vaddu)" />
+        <option text="బిల్లు ఎంత? (Billu entha?)" />
+      </options>
+      <explanation>"చాలా బాగుంది" means "very good / delicious".</explanation>
+    </item>
+    <item type="matching-pairs" id="te_f2_2">
+      <prompt>Match Telugu dining words:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="ఉప్పు" right="Salt" />
+        <pair left="చక్కెర" right="Sugar" />
+        <pair left="పండ్లు" right="Fruits" />
+        <pair left="కూరగాయలు" right="Vegetables" />
+      </pairs>
+      <explanation>Dining and market vocabulary mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="te_trophy_3">
+    <item type="word-order" id="te_tr3_1">
+      <prompt>Arrange in Telugu: "I want tea please"</prompt>
+      <targetText>I want tea</targetText>
+      <speechText>నాకు టీ కావాలి</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>నాకు టీ కావాలి</correctAnswer>
+      <words>
+        <word>టీ</word>
+        <word>నాకు</word>
+        <word>కావాలి</word>
+        <word>కాఫీ</word>
+      </words>
+      <explanation>"నాకు టీ కావాలి" = I want tea.</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tr3_2">
+      <prompt>Unit 3 Food Mastery Match:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="నీళ్లు" right="Water" />
+        <pair left="అన్నం" right="Rice" />
+        <pair left="పాలు" right="Milk" />
+        <pair left="టీ" right="Tea" />
+      </pairs>
+      <explanation>Unit 3 Dining Trophy achieved!</explanation>
+    </item>
+  </group>
+
+  <group id="te_travel_2">
+    <item type="multiple-choice" id="te_t2_1">
+      <prompt>How do you say "Ticket" in Telugu conversation?</prompt>
+      <speechText>టికెట్</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="టికెట్ (Ticket)" isCorrect="true" />
+        <option text="రైలు (Railu)" />
+        <option text="దారి (Daari)" />
+      </options>
+      <explanation>"టికెట్" is the common term used for bus and train tickets.</explanation>
+    </item>
+    <item type="word-order" id="te_t2_2">
+      <prompt>Translate: "Go straight ahead"</prompt>
+      <targetText>Go straight</targetText>
+      <speechText>నేరుగా వెళ్ళండి</speechText>
+      <speechLang>te-IN</speechLang>
+      <correctAnswer>నేరుగా వెళ్ళండి</correctAnswer>
+      <words>
+        <word>వెళ్ళండి</word>
+        <word>నేరుగా</word>
+        <word>ఆగండి</word>
+        <word>రండి</word>
+      </words>
+      <explanation>"నేరుగా వెళ్ళండి" = Go straight ahead.</explanation>
+    </item>
+  </group>
+
+  <group id="te_trophy_4">
+    <item type="multiple-choice" id="te_tr4_1">
+      <prompt>Which phrase means "Turn right"?</prompt>
+      <speechText>కుడివైపు తిరగండి</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="కుడివైపు తిరగండి (Kudivaipu thiragandi)" isCorrect="true" />
+        <option text="ఎడమవైపు చూడండి (Edamavaipu choodandi)" />
+        <option text="ఇక్కడ ఆగండి (Ikkada aagandi)" />
+      </options>
+      <explanation>"కుడివైపు" means "Right side".</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tr4_2">
+      <prompt>City navigation match:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="నగరం" right="City" />
+        <pair left="రైల్వే స్టేషన్" right="Railway station" />
+        <pair left="రోడ్డు" right="Road" />
+        <pair left="ఊరు" right="Town / Village" />
+      </pairs>
+      <explanation>Unit 4 Navigation Trophy unlocked!</explanation>
+    </item>
+  </group>
+
+  <group id="te_trophy_5">
+    <item type="multiple-choice" id="te_tr5_1">
+      <prompt>Who is "అమ్మ" (Amma) in a Telugu family?</prompt>
+      <speechText>అమ్మ</speechText>
+      <speechLang>te-IN</speechLang>
+      <options>
+        <option text="Mother" isCorrect="true" />
+        <option text="Father" />
+        <option text="Sister" />
+      </options>
+      <explanation>"అమ్మ" means Mother.</explanation>
+    </item>
+    <item type="matching-pairs" id="te_tr5_2">
+      <prompt>Telugu Grand Mastery Review:</prompt>
+      <speechLang>te-IN</speechLang>
+      <pairs>
+        <pair left="నమస్కారం" right="Greetings" />
+        <pair left="ధన్యవాదాలు" right="Thank you" />
+        <pair left="అమ్మ" right="Mother" />
+        <pair left="మిత్రుడు" right="Friend" />
+      </pairs>
+      <explanation>అభినందనలు! (Congratulations!) You have conquered the Telugu Mastery Trophy!</explanation>
+    </item>
+  </group>
+
+  <!-- ====================================================================
+       ENGLISH ADDITIONAL UNIT QUESTIONS
+       ==================================================================== -->
+  <group id="en_basics_2">
+    <item type="multiple-choice" id="en_b2_1">
+      <prompt>How do you politely ask for someone's name?</prompt>
+      <speechText>May I know your name, please?</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="May I know your name, please?" isCorrect="true" />
+        <option text="Who are you?" />
+        <option text="Tell me your name!" />
+      </options>
+      <explanation>"May I know your name, please?" is the polite professional way to inquire.</explanation>
+    </item>
+    <item type="word-order" id="en_b2_2">
+      <prompt>Assemble this polite greeting:</prompt>
+      <targetText>Pleased to meet you</targetText>
+      <speechText>It is a pleasure to meet you</speechText>
+      <speechLang>en-US</speechLang>
+      <correctAnswer>It is a pleasure to meet you</correctAnswer>
+      <words>
+        <word>pleasure</word>
+        <word>It</word>
+        <word>is</word>
+        <word>a</word>
+        <word>to</word>
+        <word>meet</word>
+        <word>you</word>
+      </words>
+      <explanation>Formal introduction phrasing.</explanation>
+    </item>
+  </group>
+
+  <group id="en_courtesy_1">
+    <item type="multiple-choice" id="en_cour_1">
+      <prompt>What should you say when someone thanks you?</prompt>
+      <speechText>You are very welcome</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="You are very welcome" isCorrect="true" />
+        <option text="No problem at all, but why?" />
+        <option text="Say nothing" />
+      </options>
+      <explanation>"You are very welcome" or "My pleasure" acknowledges gratitude politely.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_cour_2">
+      <prompt>Match polite English courtesies:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Excuse me" right="To get someone's attention" />
+        <pair left="Pardon me" right="To ask someone to repeat" />
+        <pair left="My pleasure" right="Response to Thank You" />
+        <pair left="I apologize" right="Formal way to say sorry" />
+      </pairs>
+      <explanation>High-level polite English mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="en_trophy_1">
+    <item type="multiple-choice" id="en_tr1_1">
+      <prompt>Which response is the most natural to "How do you do?"</prompt>
+      <speechText>How do you do? Pleased to meet you.</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="How do you do? Pleased to meet you." isCorrect="true" />
+        <option text="I do things every day." />
+        <option text="Yes, I am doing fine." />
+      </options>
+      <explanation>"How do you do?" is traditionally answered with "How do you do?" or "Pleased to meet you."</explanation>
+    </item>
+    <item type="matching-pairs" id="en_tr1_2">
+      <prompt>Unit 1 English Milestone Match:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Hello" right="Friendly greeting" />
+        <pair left="Good afternoon" right="Midday greeting" />
+        <pair left="See you soon" right="Friendly farewell" />
+        <pair left="Take care" right="Warm parting wish" />
+      </pairs>
+      <explanation>Unit 1 English Trophy unlocked!</explanation>
+    </item>
+  </group>
+
+  <group id="en_dinner_1">
+    <item type="multiple-choice" id="en_din_1">
+      <prompt>How do you request the bill at the end of a meal?</prompt>
+      <speechText>Could we please have the bill?</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="Could we please have the check / bill?" isCorrect="true" />
+        <option text="I want money now" />
+        <option text="Where is the food?" />
+      </options>
+      <explanation>"Could we please have the check/bill?" is the standard dining request.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_din_2">
+      <prompt>Match dining courses and terms:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Appetizer" right="Starter dish" />
+        <pair left="Main course" right="Primary entrée" />
+        <pair left="Dessert" right="Sweet end course" />
+        <pair left="Beverage" right="Drink" />
+      </pairs>
+      <explanation>Restaurant dining vocabulary perfected!</explanation>
+    </item>
+  </group>
+
+  <group id="en_trophy_2">
+    <item type="word-order" id="en_tr2_1">
+      <prompt>Assemble a dining reservation:</prompt>
+      <targetText>Table reservation request</targetText>
+      <speechText>We would like a table near the window please</speechText>
+      <speechLang>en-US</speechLang>
+      <correctAnswer>We would like a table near the window please</correctAnswer>
+      <words>
+        <word>would</word>
+        <word>We</word>
+        <word>like</word>
+        <word>a</word>
+        <word>table</word>
+        <word>near</word>
+        <word>the</word>
+        <word>window</word>
+        <word>please</word>
+      </words>
+      <explanation>Fluent restaurant communication.</explanation>
+    </item>
+  </group>
+
+  <group id="en_trophy_3">
+    <item type="multiple-choice" id="en_tr3_1">
+      <prompt>In professional business, what does "ROI" stand for?</prompt>
+      <speechText>Return on Investment</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="Return on Investment" isCorrect="true" />
+        <option text="Rate of Interest" />
+        <option text="Report of Income" />
+      </options>
+      <explanation>ROI (Return on Investment) is a cornerstone corporate finance metric.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_tr3_2">
+      <prompt>Match executive business terms:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Quarterly review" right="Every 3 months evaluation" />
+        <pair left="Stakeholder" right="Person with business interest" />
+        <pair left="Deliverable" right="Final tangible project outcome" />
+        <pair left="Milestone" right="Key stage in project timeline" />
+      </pairs>
+      <explanation>Executive Business English Trophy unlocked!</explanation>
+    </item>
+  </group>
+
+  <group id="en_travel_1">
+    <item type="multiple-choice" id="en_trav_1">
+      <prompt>What document is required for international boarding at an airport?</prompt>
+      <speechText>Boarding pass and passport</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="Boarding pass and valid passport" isCorrect="true" />
+        <option text="Library card" />
+        <option text="Gym membership" />
+      </options>
+      <explanation>A boarding pass and valid passport are required for flights.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_trav_2">
+      <prompt>Match airport and transit terminology:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Departure gate" right="Where you board plane" />
+        <pair left="Baggage claim" right="Where luggage arrives" />
+        <pair left="Customs" right="Border goods inspection" />
+        <pair left="Layover" right="Stopover between flights" />
+      </pairs>
+      <explanation>Global traveler navigation mastery!</explanation>
+    </item>
+  </group>
+
+  <group id="en_trophy_4">
+    <item type="word-order" id="en_tr4_1">
+      <prompt>Assemble hotel check-in request:</prompt>
+      <targetText>Hotel check-in</targetText>
+      <speechText>I have a reservation under the name Purnika</speechText>
+      <speechLang>en-US</speechLang>
+      <correctAnswer>I have a reservation under the name Purnika</correctAnswer>
+      <words>
+        <word>have</word>
+        <word>I</word>
+        <word>a</word>
+        <word>reservation</word>
+        <word>under</word>
+        <word>the</word>
+        <word>name</word>
+        <word>Purnika</word>
+      </words>
+      <explanation>Seamless hotel check-in phrase.</explanation>
+    </item>
+  </group>
+
+  <group id="en_idioms_1">
+    <item type="multiple-choice" id="en_id_1">
+      <prompt>What does the popular idiom "Piece of cake" mean?</prompt>
+      <speechText>A piece of cake means something very easy</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="Something remarkably easy to accomplish" isCorrect="true" />
+        <option text="A birthday party dessert" />
+        <option text="A very expensive item" />
+      </options>
+      <explanation>"Piece of cake" indicates an effortless task.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_id_2">
+      <prompt>Match English idioms with their meanings:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Break a leg" right="Good luck!" />
+        <pair left="Under the weather" right="Feeling slightly unwell" />
+        <pair left="Bite the bullet" right="Face a difficult situation bravely" />
+        <pair left="Hit the nail on the head" right="Exactly right" />
+      </pairs>
+      <explanation>Superb native English idiomatic fluency!</explanation>
+    </item>
+  </group>
+
+  <group id="en_trophy_5">
+    <item type="multiple-choice" id="en_tr5_1">
+      <prompt>What does "Once in a blue moon" mean?</prompt>
+      <speechText>Once in a blue moon means very rarely</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="Occurs very rarely" isCorrect="true" />
+        <option text="Happens every night" />
+        <option text="Never happens" />
+      </options>
+      <explanation>"Once in a blue moon" means extraordinarily rare.</explanation>
+    </item>
+    <item type="matching-pairs" id="en_tr5_2">
+      <prompt>English Fluency Grand Mastery Match:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Collaboration" right="Working effectively together" />
+        <pair left="Eloquent" right="Fluent and persuasive speech" />
+        <pair left="Comprehensive" right="Covering all aspects completely" />
+        <pair left="Mastery" right="Highest level of skill" />
+      </pairs>
+      <explanation>Congratulations! You have completed all 5 Units of English Fluency!</explanation>
+    </item>
+  </group>
+
+  <!-- ====================================================================
+       SPANISH ADDITIONAL UNIT QUESTIONS
+       ==================================================================== -->
+  <group id="cafe_1">
+    <item type="multiple-choice" id="c1_1">
+      <prompt>How do you say "I would like a coffee, please" in Spanish?</prompt>
+      <speechText>Quisiera un café, por favor</speechText>
+      <speechLang>es-ES</speechLang>
+      <options>
+        <option text="Quisiera un café, por favor" isCorrect="true" />
+        <option text="Dame café rápido" />
+        <option text="El agua está fría" />
+      </options>
+      <explanation>"Quisiera... por favor" is the standard polite phrasing in Spanish cafés.</explanation>
+    </item>
+    <item type="matching-pairs" id="c1_2">
+      <prompt>Match Spanish beverage and food words:</prompt>
+      <speechLang>es-ES</speechLang>
+      <pairs>
+        <pair left="El té" right="The tea" />
+        <pair left="El café" right="The coffee" />
+        <pair left="La leche" right="The milk" />
+        <pair left="El azúcar" right="The sugar" />
+      </pairs>
+      <explanation>Café vocabulary mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="people_1">
+    <item type="multiple-choice" id="p1_1">
+      <prompt>What is "The friend" (male) in Spanish?</prompt>
+      <speechText>El amigo</speechText>
+      <speechLang>es-ES</speechLang>
+      <options>
+        <option text="El amigo" isCorrect="true" />
+        <option text="El profesor" />
+        <option text="El niño" />
+      </options>
+      <explanation>"El amigo" means the male friend, "La amiga" female friend.</explanation>
+    </item>
+    <item type="matching-pairs" id="p1_2">
+      <prompt>Match Spanish pronouns:</prompt>
+      <speechLang>es-ES</speechLang>
+      <pairs>
+        <pair left="Yo" right="I" />
+        <pair left="Tú" right="You (informal)" />
+        <pair left="Él" right="He" />
+        <pair left="Ella" right="She" />
+      </pairs>
+      <explanation>Pronouns mastered!</explanation>
+    </item>
+  </group>
+
+  <group id="unit1_review">
+    <item type="multiple-choice" id="u1r_1">
+      <prompt>How do you say "Thank you very much" in Spanish?</prompt>
+      <speechText>Muchas gracias</speechText>
+      <speechLang>es-ES</speechLang>
+      <options>
+        <option text="Muchas gracias" isCorrect="true" />
+        <option text="De nada" />
+        <option text="Por favor" />
+      </options>
+      <explanation>"Muchas gracias" means Thank you very much.</explanation>
+    </item>
+    <item type="matching-pairs" id="u1r_2">
+      <prompt>Spanish Unit 1 Review Match:</prompt>
+      <speechLang>es-ES</speechLang>
+      <pairs>
+        <pair left="Hola" right="Hello" />
+        <pair left="Adiós" right="Goodbye" />
+        <pair left="Por favor" right="Please" />
+        <pair left="Gracias" right="Thank you" />
+      </pairs>
+      <explanation>¡Muy bien! You reviewed all of Unit 1.</explanation>
+    </item>
+  </group>
+
+  <group id="placement_test">
+    <item type="multiple-choice" id="pt_1">
+      <prompt>Choose the correct translation for "Welcome":</prompt>
+      <speechText>Welcome to learning</speechText>
+      <speechLang>en-US</speechLang>
+      <options>
+        <option text="స్వాగతం / Welcome" isCorrect="true" />
+        <option text="వీడ్కోలు / Goodbye" />
+        <option text="ధన్యవాదాలు / Thank you" />
+      </options>
+      <explanation>"స్వాగతం / Welcome" is the universal welcoming phrase.</explanation>
+    </item>
+    <item type="matching-pairs" id="pt_2">
+      <prompt>Match placement concepts:</prompt>
+      <speechLang>en-US</speechLang>
+      <pairs>
+        <pair left="Hello" right="Greetings" />
+        <pair left="Thank you" right="Gratitude" />
+        <pair left="Friend" right="Companion" />
+        <pair left="Learn" right="Gain knowledge" />
+      </pairs>
+      <explanation>Placement assessment completed! You are ready for your custom curriculum.</explanation>
+    </item>
+  </group>
+</questions>

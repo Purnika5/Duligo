@@ -1,0 +1,481 @@
+/* ==========================================================================
+   DULIGO - Interactive Lesson Engine Styles
+   Quiz Shell, Question Types, Word Bubbles, Matching, Feedback Drawer & Completion
+   ========================================================================== */
+
+.lesson-screen-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-primary);
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+  overflow-y: auto;
+}
+
+.lesson-screen-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Lesson Top Bar
+   -------------------------------------------------------------------------- */
+.lesson-topbar {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 20px 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.lesson-close-btn {
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast);
+  padding: 4px;
+}
+.lesson-close-btn:hover {
+  color: var(--text-primary);
+}
+
+.lesson-progress-wrap {
+  flex: 1;
+}
+
+.lesson-hearts-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--red);
+}
+
+.heart-pulse {
+  animation: bounce 0.6s ease;
+}
+
+/* --------------------------------------------------------------------------
+   Lesson Question Container
+   -------------------------------------------------------------------------- */
+.lesson-content-area {
+  flex: 1;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 140px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.question-header {
+  margin-bottom: 24px;
+}
+
+.question-prompt-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.question-prompt-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* Speaker audio button row */
+.audio-prompt-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0 28px 0;
+}
+
+.speaker-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  background-color: var(--blue);
+  box-shadow: 0 4px 0 var(--blue-dark);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform var(--transition-fast);
+}
+.speaker-btn:hover {
+  filter: brightness(1.08);
+}
+.speaker-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--blue-dark);
+}
+
+.speaker-btn-turtle {
+  width: 44px;
+  height: 44px;
+  background-color: var(--blue-light);
+  color: var(--blue-dark);
+  box-shadow: 0 3px 0 var(--border-subtle);
+}
+[data-theme="dark"] .speaker-btn-turtle {
+  background-color: var(--blue-subtle);
+  color: var(--blue);
+}
+
+.prompt-speech-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Question Type 1: Card Selection / Multiple Choice
+   -------------------------------------------------------------------------- */
+.cards-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.option-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px 16px;
+  border: 2px solid var(--border-subtle);
+  box-shadow: 0 4px 0 var(--border-subtle);
+  border-radius: var(--radius-xl);
+  background-color: var(--bg-card);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+.option-card:hover {
+  background-color: var(--bg-card-hover);
+  border-color: var(--border-strong);
+}
+
+.option-card.selected {
+  background-color: var(--blue-light);
+  border-color: var(--blue);
+  box-shadow: 0 4px 0 var(--blue);
+  color: var(--blue-dark);
+}
+[data-theme="dark"] .option-card.selected {
+  background-color: var(--blue-subtle);
+  color: var(--blue);
+}
+
+.option-card-icon {
+  font-size: 40px;
+}
+
+.option-card-label {
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.option-key-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Question Type 2: Sentence Builder & Word Bank
+   -------------------------------------------------------------------------- */
+.sentence-assembly-area {
+  min-height: 80px;
+  border-bottom: 2px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0 20px 0;
+  margin-bottom: 36px;
+}
+
+.word-bank-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.word-bubble {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-subtle);
+  box-shadow: 0 4px 0 var(--border-subtle);
+  border-radius: var(--radius-lg);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: transform var(--transition-fast), background var(--transition-fast), opacity var(--transition-fast);
+  user-select: none;
+}
+
+.word-bubble:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.word-bubble:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--border-subtle);
+}
+
+.word-bubble.in-bank-used {
+  background-color: var(--border-subtle);
+  color: transparent;
+  box-shadow: none;
+  border-color: transparent;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Question Type 3: Matching Pairs
+   -------------------------------------------------------------------------- */
+.matching-pairs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  width: 100%;
+}
+
+.pair-tile {
+  padding: 18px 16px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-subtle);
+  box-shadow: 0 4px 0 var(--border-subtle);
+  border-radius: var(--radius-xl);
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+.pair-tile:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.pair-tile.selected {
+  background-color: var(--blue-light);
+  border-color: var(--blue);
+  box-shadow: 0 4px 0 var(--blue);
+  color: var(--blue-dark);
+}
+[data-theme="dark"] .pair-tile.selected {
+  background-color: var(--blue-subtle);
+  color: var(--blue);
+}
+
+.pair-tile.matched {
+  background-color: var(--green-light);
+  border-color: var(--green);
+  color: var(--green-dark);
+  box-shadow: none;
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.pair-tile.wrong {
+  background-color: var(--red-light);
+  border-color: var(--red);
+  color: var(--red-dark);
+  box-shadow: 0 4px 0 var(--red);
+  animation: bounce 0.4s ease;
+}
+
+/* --------------------------------------------------------------------------
+   Bottom Drawer / Feedback Bar
+   -------------------------------------------------------------------------- */
+.lesson-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-primary);
+  border-top: 2px solid var(--border-subtle);
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1250;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.bottom-bar-inner {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Feedback Drawer States */
+.lesson-bottom-bar.feedback-correct {
+  background-color: var(--green-light);
+  border-top-color: var(--green);
+}
+[data-theme="dark"] .lesson-bottom-bar.feedback-correct {
+  background-color: #122815;
+}
+
+.lesson-bottom-bar.feedback-incorrect {
+  background-color: var(--red-light);
+  border-top-color: var(--red);
+}
+[data-theme="dark"] .lesson-bottom-bar.feedback-incorrect {
+  background-color: #2b1315;
+}
+
+.feedback-details {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.feedback-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feedback-correct .feedback-icon {
+  background-color: var(--green);
+  color: #ffffff;
+}
+
+.feedback-incorrect .feedback-icon {
+  background-color: var(--red);
+  color: #ffffff;
+}
+
+.feedback-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.feedback-title {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.feedback-correct .feedback-title {
+  color: var(--green-dark);
+}
+[data-theme="dark"] .feedback-correct .feedback-title {
+  color: var(--green);
+}
+
+.feedback-incorrect .feedback-title {
+  color: var(--red-dark);
+}
+[data-theme="dark"] .feedback-incorrect .feedback-title {
+  color: var(--red);
+}
+
+.feedback-explanation {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Lesson Complete Screen
+   -------------------------------------------------------------------------- */
+.lesson-complete-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.complete-title {
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--yellow-dark);
+}
+
+.complete-mascot {
+  width: 160px;
+  height: 160px;
+  animation: bounce 1.5s infinite ease-in-out;
+}
+
+.complete-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.complete-stat-card {
+  padding: 18px 12px;
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--border-subtle);
+  background-color: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.complete-stat-title {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.complete-stat-val {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+/* Exit confirmation must appear above the full-screen lesson overlay (z-index 1200) */
+#exit-confirm-modal { z-index: 3000; }

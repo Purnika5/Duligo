@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<achievements>
+  <badge id="wildfire" name="Wildfire" icon="🔥" category="streak">
+    <description>Reach a 3-day learning streak</description>
+    <target>3</target>
+    <rewardGems>50</rewardGems>
+  </badge>
+  <badge id="sharpshooter" name="Sharpshooter" icon="🎯" category="accuracy">
+    <description>Complete a lesson with 100% flawless accuracy</description>
+    <target>1</target>
+    <rewardGems>30</rewardGems>
+  </badge>
+  <badge id="sage" name="Sage" icon="🦉" category="xp">
+    <description>Earn 100 total XP points across your courses</description>
+    <target>100</target>
+    <rewardGems>40</rewardGems>
+  </badge>
+  <badge id="scholar" name="Scholar" icon="🎓" category="completion">
+    <description>Complete all lesson modules in Unit 1</description>
+    <target>4</target>
+    <rewardGems>75</rewardGems>
+  </badge>
+  <badge id="polyglot" name="Polyglot" icon="🌍" category="explorer">
+    <description>Explore 2 or more distinct language courses</description>
+    <target>2</target>
+    <rewardGems>60</rewardGems>
+  </badge>
+  <badge id="overachiever" name="Overachiever" icon="🏆" category="league">
+    <description>Finish inside the top 5 of your weekly leaderboard</description>
+    <target>5</target>
+    <rewardGems>100</rewardGems>
+  </badge>
+</achievements>

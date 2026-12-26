@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duligo - The Free, Fun Language Learning App</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2358cc02'/><circle cx='38' cy='42' r='14' fill='white'/><circle cx='62' cy='42' r='14' fill='white'/><circle cx='40' cy='42' r='7' fill='%233c3c3c'/><circle cx='64' cy='42' r='7' fill='%233c3c3c'/><polygon points='50,50 42,62 58,62' fill='%23ff9600'/></svg>">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter for sleek modern UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/path.css">
+  <link rel="stylesheet" href="css/lesson.css">
+  <link rel="stylesheet" href="css/views.css">
+</head>
+<body>
+
+  <!-- Confetti Canvas for Lesson Celebrations -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Friendly Alert Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main Application Shell -->
+  <div class="app-container">
+
+    <!-- ====================================================================
+         LEFT SIDEBAR NAVIGATION (Desktop)
+         ==================================================================== -->
+    <aside class="app-sidebar">
+      <a href="#" class="brand-header" id="brand-home-link" title="Duligo Home">
+        <div class="brand-logo-icon">
+          <!-- Mascot Face SVG Icon -->
+          <svg viewBox="0 0 100 100" width="40" height="40">
+            <circle cx="50" cy="50" r="46" fill="#58cc02" />
+            <!-- Eyes -->
+            <ellipse cx="36" cy="42" rx="14" ry="16" fill="#ffffff" />
+            <ellipse cx="64" cy="42" rx="14" ry="16" fill="#ffffff" />
+            <ellipse cx="38" cy="42" rx="7" ry="8" fill="#3c3c3c" />
+            <ellipse cx="66" cy="42" rx="7" ry="8" fill="#3c3c3c" />
+            <circle cx="36" cy="39" r="2.5" fill="#ffffff" />
+            <circle cx="64" cy="39" r="2.5" fill="#ffffff" />
+            <!-- Beak -->
+            <path d="M 50 48 L 41 62 L 59 62 Z" fill="#ff9600" />
+            <!-- Cheeks -->
+            <circle cx="24" cy="56" r="6" fill="#ff4b4b" opacity="0.3" />
+            <circle cx="76" cy="56" r="6" fill="#ff4b4b" opacity="0.3" />
+          </svg>
+        </div>
+        <span class="brand-title">duligo</span>
+      </a>
+
+      <nav class="nav-menu" id="sidebar-nav">
+        <button class="nav-item active" data-view="learn">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/>
+            </svg>
+          </div>
+          <span>Learn</span>
+        </button>
+
+        <button class="nav-item" data-view="practice">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5h-2v-2h2v2zm0-4h-2V7h2v5.5z"/>
+            </svg>
+          </div>
+          <span>Practice</span>
+        </button>
+
+        <button class="nav-item" data-view="leaderboard">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/>
+            </svg>
+          </div>
+          <span>Leaderboard</span>
+        </button>
+
+        <button class="nav-item" data-view="quests">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6h-6z"/>
+            </svg>
+          </div>
+          <span>Quests</span>
+        </button>
+
+        <button class="nav-item" data-view="shop">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.9 8.89l-1.05-4.37c-.22-.9-1-1.52-1.91-1.52H5.05c-.9 0-1.69.63-1.9 1.52L2.1 8.89c-.24 1.02-.02 2.06.62 2.88.08.11.19.19.28.29V19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-6.94c.09-.1.2-.18.28-.28.64-.82.87-1.87.62-2.89zm-2.99-3.09l.86 3.6c.11.45.03.88-.22 1.19-.24.3-.65.51-1.15.51-.77 0-1.4-.62-1.4-1.4V5.8h1.91zM13 5.8h2v3.7c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5V5.8zm-4 0v3.7c0 .83-.67 1.5-1.5 1.5S6 10.33 6 9.5V5.8h3zm-4.66.72L5.2 5.8h1.8v3.7c0 .78-.63 1.4-1.4 1.4-.5 0-.91-.21-1.15-.51-.25-.31-.33-.74-.22-1.19l.11-.68zM18 19H6v-6.03c.31.02.62-.07.88-.22.61-.35 1.01-.98 1.09-1.7.08.72.48 1.35 1.09 1.7.26.15.57.24.88.22.31.02.62-.07.88-.22.61-.35 1.01-.98 1.09-1.7.08.72.48 1.35 1.09 1.7.26.15.57.24.88.22.31.02.62-.07.88-.22.61-.35 1.01-.98 1.09-1.7.08.72.48 1.35 1.09 1.7.26.15.57.24.88.22V19z"/>
+            </svg>
+          </div>
+          <span>Shop</span>
+        </button>
+
+        <button class="nav-item" data-view="profile">
+          <div class="nav-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+          </div>
+          <span>Profile</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card" id="sidebar-user-card" style="display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background-color: var(--bg-secondary); border-radius: var(--radius-lg); border: 2px solid var(--border-subtle); margin-bottom: 8px; cursor: pointer;" title="Log out">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <div style="font-size: 22px;" id="sidebar-user-avatar">🦉</div>
+            <div style="display: flex; flex-direction: column;">
+              <span style="font-weight: 800; font-size: 14px;" id="sidebar-user-name">Purnika</span>
+              <span style="font-size: 11px; color: var(--text-secondary);">Logged In</span>
+            </div>
+          </div>
+          <button class="btn-3d btn-sm btn-outline" id="sidebar-auth-btn" style="padding: 4px 10px; font-size: 11px;">Log out</button>
+        </div>
+
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">
+          <span>Dark Mode</span>
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         MOBILE TOPBAR (Shown on small viewports)
+         ==================================================================== -->
+    <header class="mobile-topbar">
+      <div class="course-selector-btn" id="mobile-course-btn">
+        <span id="mobile-active-flag">🇮🇳</span>
+      </div>
+
+      <div class="stat-pill badge-streak" id="mobile-streak-pill">
+        <span class="streak-flame-icon">🔥</span>
+        <span id="mobile-streak-count">1</span>
+      </div>
+
+      <div class="stat-pill badge-gem" id="mobile-gem-pill">
+        <span>💎</span>
+        <span id="mobile-gems-count">500</span>
+      </div>
+
+      <div class="stat-pill badge-heart" id="mobile-heart-pill">
+        <span>❤️</span>
+        <span id="mobile-hearts-count">5</span>
+      </div>
+
+      <button id="mobile-login-btn" style="font-size: 20px; cursor: pointer; padding: 4px;" title="Account / Login">
+        👤
+      </button>
+    </header>
+
+    <!-- ====================================================================
+         CENTER MAIN CONTENT AREA
+         ==================================================================== -->
+    <main class="app-main">
+      <div class="main-view-container" id="main-view-container">
+        <!-- Views are rendered dynamically by ui-manager.js -->
+      </div>
+    </main>
+
+    <!-- ====================================================================
+         RIGHT AUXILIARY PANEL (Desktop)
+         ==================================================================== -->
+    <aside class="app-right-panel">
+      <!-- Top Stats Row -->
+      <div class="top-stats-row">
+        <!-- Language Course Selector -->
+        <div class="course-selector-btn" id="course-selector-btn" title="Change Course">
+          <span id="active-flag-emoji" style="font-size: 24px;">🇮🇳</span>
+          <span id="active-course-name" style="font-weight: 800; font-size: 14px;">Telugu</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: var(--text-muted);">
+            <path d="M7 10l5 5 5-5z"/>
+          </svg>
+        </div>
+
+        <!-- Streak Pill -->
+        <div class="stat-pill badge-streak" id="streak-pill" title="Current Day Streak">
+          <span class="streak-flame-icon">🔥</span>
+          <span id="streak-counter">1</span>
+        </div>
+
+        <!-- Gems Pill -->
+        <div class="stat-pill badge-gem" id="gems-pill" title="Available Lingots/Gems">
+          <span>💎</span>
+          <span id="gems-counter">500</span>
+        </div>
+
+        <!-- Hearts Pill -->
+        <div class="stat-pill badge-heart" id="hearts-pill" title="Hearts Remaining">
+          <span>❤️</span>
+          <span id="hearts-counter">5</span>
+        </div>
+      </div>
+
+      <!-- 100% Free Education Pledge Card (No Subscriptions!) -->
+      <div class="free-pledge-card">
+        <span class="free-badge">100% FREE LEARNING</span>
+        <h3 class="free-title">Education For Everyone</h3>
+        <p class="free-desc">All courses (Telugu, English, Spanish &amp; more) and practice sessions are completely free. No subscriptions or hidden fees!</p>
+      </div>
+
+      <!-- Daily Quests Preview Widget -->
+      <div class="side-widget-card" id="side-quests-widget">
+        <div class="widget-header">
+          <h4 class="widget-title">Daily Quests</h4>
+          <span class="widget-action-link" data-view="quests">View All</span>
+        </div>
+        <div id="side-quests-content" style="display: flex; flex-direction: column; gap: 14px;">
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+
+      <!-- Leaderboard Ranking Preview Widget -->
+      <div class="side-widget-card" id="side-leaderboard-widget">
+        <div class="widget-header">
+          <h4 class="widget-title">Unlock Leaderboards</h4>
+          <span class="widget-action-link" data-view="leaderboard">View League</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div style="font-size: 32px;">🏆</div>
+          <div>
+            <div style="font-weight: 800; font-size: 15px;" id="side-league-name">Bronze League</div>
+            <div style="font-size: 13px; color: var(--text-secondary);" id="side-league-rank">Top 7 advance to Silver!</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         MOBILE BOTTOM NAVIGATION BAR
+         ==================================================================== -->
+    <nav class="mobile-nav-bar">
+      <button class="mobile-nav-item active" data-view="learn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+        <span>Learn</span>
+      </button>
+      <button class="mobile-nav-item" data-view="practice">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5h-2v-2h2v2zm0-4h-2V7h2v5.5z"/></svg>
+        <span>Practice</span>
+      </button>
+      <button class="mobile-nav-item" data-view="leaderboard">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2z"/></svg>
+        <span>League</span>
+      </button>
+      <button class="mobile-nav-item" data-view="quests">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6h-6z"/></svg>
+        <span>Quests</span>
+      </button>
+      <button class="mobile-nav-item" data-view="shop">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 8.89l-1.05-4.37c-.22-.9-1-1.52-1.91-1.52H5.05c-.9 0-1.69.63-1.9 1.52L2.1 8.89c-.24 1.02-.02 2.06.62 2.88.08.11.19.19.28.29V19c0 1.1 2 2 2h14c1.1 0 2-.9 2-2v-6.94c.09-.1.2-.18.28-.28.64-.82.87-1.87.62-2.89z"/></svg>
+        <span>Shop</span>
+      </button>
+      <button class="mobile-nav-item" data-view="profile">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        <span>Profile</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- ======================================================================
+       INTERACTIVE LESSON OVERLAY MODAL
+       ====================================================================== -->
+  <div class="lesson-screen-overlay" id="lesson-screen-overlay">
+    <!-- Lesson Top Navigation -->
+    <div class="lesson-topbar">
+      <button class="lesson-close-btn" id="lesson-exit-btn" title="Quit Lesson">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+          <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/>
+        </svg>
+      </button>
+
+      <div class="lesson-progress-wrap">
+        <div class="progress-track progress-track-lg">
+          <div class="progress-fill" id="lesson-progress-bar" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="lesson-hearts-display" id="lesson-hearts-wrap">
+        <span id="lesson-hearts-icon">❤️</span>
+        <span id="lesson-hearts-num">5</span>
+      </div>
+    </div>
+
+    <!-- Active Question Content -->
+    <div class="lesson-content-area" id="lesson-content-area">
+      <!-- Dynamic Question Components Rendered Here -->
+    </div>
+
+    <!-- Bottom Feedback & Action Drawer -->
+    <footer class="lesson-bottom-bar" id="lesson-bottom-bar">
+      <div class="bottom-bar-inner">
+        <div class="feedback-details" id="feedback-details" style="display: none;">
+          <div class="feedback-icon" id="feedback-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+            </svg>
+          </div>
+          <div class="feedback-texts">
+            <div class="feedback-title" id="feedback-title">Nicely done!</div>
+            <div class="feedback-explanation" id="feedback-explanation"></div>
+          </div>
+        </div>
+
+        <div style="margin-left: auto; display: flex; gap: 12px;">
+          <button class="btn-3d btn-gray" id="lesson-skip-btn">Skip</button>
+          <button class="btn-3d btn-green" id="lesson-check-btn">Check</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ======================================================================
+       UNIT GUIDEBOOK MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="guidebook-modal">
+    <div class="modal-card modal-card-lg">
+      <button class="modal-close-btn" id="guidebook-close-btn">&times;</button>
+      <div id="guidebook-modal-content">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       ONBOARDING & PLACEMENT TEST MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="onboarding-modal">
+    <div class="modal-card modal-card-lg" id="onboarding-modal-card">
+      <!-- Steps rendered dynamically by ui-manager.js -->
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       COURSE SELECTOR MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="course-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="course-modal-close-btn">&times;</button>
+      <h3 style="font-size: 22px; font-weight: 900; margin-bottom: 20px;">Choose a Language</h3>
+      <div id="course-modal-list" class="language-options-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       EXIT LESSON CONFIRMATION MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="exit-confirm-modal">
+    <div class="modal-card" style="text-align: center; max-width: 420px;">
+      <div style="font-size: 48px; margin-bottom: 12px;">🦉</div>
+      <h3 style="font-size: 24px; font-weight: 900; margin-bottom: 8px;">Wait, don't leave!</h3>
+      <p style="color: var(--text-secondary); margin-bottom: 24px; font-weight: 600;">
+        If you quit now, all progress in this lesson will be lost.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <button class="btn-3d btn-blue btn-full" id="exit-modal-keep-learning-btn">Keep Learning</button>
+        <button class="btn-3d btn-outline btn-full" id="exit-modal-quit-btn">End Session</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       LOGIN & PROFILE SWITCHER MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop auth-gate" id="auth-modal">
+    <div class="modal-card" style="max-width: 480px;">
+      <button class="modal-close-btn" id="auth-modal-close-btn" style="display:none;">&times;</button>
+      <div style="text-align: center; margin-bottom: 20px;">
+        <div style="font-size: 52px; margin-bottom: 8px;">🦉</div>
+        <h2 style="font-size: 26px; font-weight: 900;" id="auth-modal-title">Welcome to Duligo</h2>
+        <p style="color: var(--text-secondary); font-size: 14px; font-weight: 600;">Sign in to save your daily streak, XP &amp; Telugu/English lessons.</p>
+      </div>
+
+      <!-- Auth Tabs -->
+      <div style="display: flex; gap: 8px; margin-bottom: 20px; border-bottom: 2px solid var(--border-subtle); padding-bottom: 8px;">
+        <button class="btn-3d btn-sm btn-blue" id="auth-tab-login" style="flex: 1;">Log In</button>
+        <button class="btn-3d btn-sm btn-outline" id="auth-tab-signup" style="flex: 1;">Create Account</button>
+      </div>
+
+      <!-- Auth Form -->
+      <form id="auth-form" style="display: flex; flex-direction: column; gap: 14px;">
+        <div id="auth-name-group" style="display: none; flex-direction: column; gap: 4px;">
+          <label style="font-size: 13px; font-weight: 800; color: var(--text-secondary);">Full Name</label>
+          <input type="text" id="auth-input-name" placeholder="Enter your name" style="padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid var(--border-subtle); background: var(--bg-card); font-weight: 700;">
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <label style="font-size: 13px; font-weight: 800; color: var(--text-secondary);">Username or Email</label>
+          <input type="text" id="auth-input-email" placeholder="Username" autocomplete="username" required style="padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid var(--border-subtle); background: var(--bg-card); font-weight: 700;">
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <label style="font-size: 13px; font-weight: 800; color: var(--text-secondary);">Password</label>
+          <input type="password" id="auth-input-password" placeholder="••••••••" autocomplete="current-password" required style="padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid var(--border-subtle); background: var(--bg-card); font-weight: 700;">
+        </div>
+
+        <div id="auth-error" role="alert" style="display:none; background:#fee2e2; color:#b91c1c; border:2px solid #fca5a5; border-radius:var(--radius-lg); padding:10px 14px; font-size:13px; font-weight:800;"></div>
+
+        <button type="submit" class="btn-3d btn-green btn-full btn-lg" id="auth-submit-btn" style="margin-top: 6px;">
+          Log In
+        </button>
+      </form>
+
+      <!-- Instant One-Click Demo Profiles -->
+      <div style="margin-top: 24px; padding-top: 18px; border-top: 2px solid var(--border-subtle);">
+        <div style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); text-align: center; margin-bottom: 12px;">
+          Or use a demo account (tap to fill, then press Log In)
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="card-3d card-hoverable" id="demo-user-purnika" style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span style="font-size: 24px;">🦉</span>
+              <div>
+                <div style="font-weight: 900; font-size: 15px;">Purnika</div>
+                <div style="font-size: 12px; color: var(--text-secondary);">Learning Telugu 🇮🇳 &amp; English 🇺🇸</div>
+              </div>
+            </div>
+            <span class="badge-pill badge-streak" style="font-size: 11px;">purnika / duligo123</span>
+          </div>
+
+          <div class="card-3d card-hoverable" id="demo-user-alex" style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span style="font-size: 24px;">🌟</span>
+              <div>
+                <div style="font-weight: 900; font-size: 15px;">Alex (Polyglot)</div>
+                <div style="font-size: 12px; color: var(--text-secondary);">500 XP • Gold League</div>
+              </div>
+            </div>
+            <span class="badge-pill badge-gem" style="font-size: 11px;">alex / duligo123</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/sound-service.js"></script>
+  <script src="js/auth-service.js"></script>
+  <script src="js/storage-service.js"></script>
+  <script src="js/embedded-data.js"></script>
+  <script src="js/xml-service.js"></script>
+  <script src="js/lesson-engine.js"></script>
+  <script src="js/ui-manager.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

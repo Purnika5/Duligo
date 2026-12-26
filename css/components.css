@@ -1,0 +1,378 @@
+/* ==========================================================================
+   DULIGO - Professional Components UI Kit
+   Refined Tactile Buttons, Modern Cards, Clean Badges, Modals & Toast
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Modern Refined Tactile Button System
+   -------------------------------------------------------------------------- */
+.btn-3d {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  position: relative;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  outline: none;
+  user-select: none;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+}
+
+.btn-3d:active {
+  transform: translateY(1.5px) !important;
+  box-shadow: none !important;
+}
+
+/* Button Color Variants */
+.btn-green {
+  background-color: var(--green);
+  color: #ffffff;
+  border: 1px solid var(--green-dark);
+  box-shadow: 0 2px 0 var(--green-dark);
+}
+.btn-green:hover {
+  filter: brightness(1.05);
+}
+
+.btn-blue {
+  background-color: var(--blue);
+  color: #ffffff;
+  border: 1px solid var(--blue-dark);
+  box-shadow: 0 2px 0 var(--blue-dark);
+}
+.btn-blue:hover {
+  filter: brightness(1.05);
+}
+
+.btn-indigo {
+  background-color: var(--indigo);
+  color: #ffffff;
+  border: 1px solid var(--indigo-dark);
+  box-shadow: 0 2px 0 var(--indigo-dark);
+}
+.btn-indigo:hover {
+  filter: brightness(1.05);
+}
+
+.btn-orange {
+  background-color: var(--orange);
+  color: #ffffff;
+  border: 1px solid var(--orange-dark);
+  box-shadow: 0 2px 0 var(--orange-dark);
+}
+.btn-orange:hover {
+  filter: brightness(1.05);
+}
+
+.btn-red {
+  background-color: var(--red);
+  color: #ffffff;
+  border: 1px solid var(--red-dark);
+  box-shadow: 0 2px 0 var(--red-dark);
+}
+.btn-red:hover {
+  filter: brightness(1.05);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.btn-outline:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--border-strong);
+}
+
+.btn-gray {
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.btn-gray:hover {
+  background-color: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.btn-disabled {
+  background-color: var(--border-subtle) !important;
+  color: var(--text-muted) !important;
+  box-shadow: none !important;
+  border: 1px solid transparent !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+.btn-sm {
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: var(--radius-sm);
+}
+
+.btn-lg {
+  padding: 13px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Modern Professional Cards
+   -------------------------------------------------------------------------- */
+.card-3d {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+  transition: all var(--transition-fast);
+}
+
+.card-hoverable {
+  cursor: pointer;
+}
+.card-hoverable:hover {
+  background-color: var(--bg-card-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-elevation);
+}
+
+.card-selectable {
+  cursor: pointer;
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+.card-selectable:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-card-hover);
+}
+.card-selectable.selected {
+  border-color: var(--blue);
+  background-color: var(--blue-light);
+  box-shadow: 0 0 0 1px var(--blue);
+}
+
+/* --------------------------------------------------------------------------
+   Progress Bars
+   -------------------------------------------------------------------------- */
+.progress-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.progress-track {
+  flex: 1;
+  height: 10px;
+  background-color: var(--border-subtle);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-track-sm {
+  height: 6px;
+}
+
+.progress-track-lg {
+  height: 14px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background-color: var(--green);
+  transition: width 0.35s ease;
+}
+
+.progress-fill-blue { background-color: var(--blue); }
+.progress-fill-orange { background-color: var(--orange); }
+.progress-fill-indigo { background-color: var(--indigo); }
+
+/* --------------------------------------------------------------------------
+   Refined Badges & Pills
+   -------------------------------------------------------------------------- */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+}
+
+.badge-streak {
+  color: var(--orange-dark);
+  background-color: var(--orange-light);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-gem {
+  color: var(--blue-dark);
+  background-color: var(--blue-light);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.badge-heart {
+  color: var(--red-dark);
+  background-color: var(--red-light);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.badge-xp {
+  color: var(--yellow-dark);
+  background-color: var(--yellow-light);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   Modern Modal Overlays
+   -------------------------------------------------------------------------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+}
+
+.modal-backdrop.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: var(--shadow-elevation);
+  padding: 32px 28px;
+  position: relative;
+  transform: scale(0.96);
+  transition: transform var(--transition-fast);
+}
+
+.modal-backdrop.active .modal-card {
+  transform: scale(1);
+}
+
+.modal-card-lg {
+  max-width: 680px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  font-size: 20px;
+  cursor: pointer;
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+.modal-close-btn:hover {
+  background: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+/* Form Inputs */
+input[type="text"], input[type="password"], input[type="email"], select {
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Toast */
+.toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2000;
+  pointer-events: none;
+}
+
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevation);
+  font-weight: 600;
+  font-size: 14px;
+  animation: popIn 0.2s ease-out;
+  min-width: 280px;
+  max-width: 420px;
+}
+
+.toast-success { border-left: 4px solid var(--green); }
+.toast-warning { border-left: 4px solid var(--orange); }
+.toast-error { border-left: 4px solid var(--red); }
+.toast-info { border-left: 4px solid var(--blue); }
+
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1500;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Login gate: full-screen, sits above everything until the user signs in */
+.modal-backdrop.auth-gate { z-index: 5000; background: linear-gradient(135deg, #58cc02 0%, #1cb0f6 100%); backdrop-filter: none; }

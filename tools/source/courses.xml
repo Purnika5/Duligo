@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+  <course id="en" name="English" flag="🇺🇸" learners="45.2M" level="A1-C1" color="#1cb0f6">
+    <description>Master global English for conversations, careers, travel, and international tests.</description>
+    <speechLang>en-US</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+  <course id="te" name="Telugu" flag="🇮🇳" learners="12.4M" level="A1-B2" color="#ff9600">
+    <description>Learn beautiful Telugu (తెలుగు), one of the classical languages of India, spoken by over 90 million people.</description>
+    <speechLang>te-IN</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+  <course id="es" name="Spanish" flag="🇪🇸" learners="34.8M" level="A1-B2" color="#58cc02">
+    <description>Learn the world's 2nd most spoken native language with lively practical vocabulary!</description>
+    <speechLang>es-ES</speechLang>
+    <totalUnits>4</totalUnits>
+  </course>
+  <course id="fr" name="French" flag="🇫🇷" learners="21.4M" level="A1-B2" color="#ce82ff">
+    <description>Master French pronunciation, chic café conversations, and rich culture.</description>
+    <speechLang>fr-FR</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+  <course id="de" name="German" flag="🇩🇪" learners="14.2M" level="A1-B1" color="#ff4b4b">
+    <description>Conquer German grammar, compound words, and everyday essentials.</description>
+    <speechLang>de-DE</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+  <course id="ja" name="Japanese" flag="🇯🇵" learners="17.9M" level="N5-N4" color="#ffc800">
+    <description>Learn Hiragana, Katakana, and key phrases for traveling in Japan.</description>
+    <speechLang>ja-JP</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+  <course id="it" name="Italian" flag="🇮🇹" learners="9.6M" level="A1-B1" color="#2b70c9">
+    <description>Explore the melodious language of art, delicious food, and romance.</description>
+    <speechLang>it-IT</speechLang>
+    <totalUnits>3</totalUnits>
+  </course>
+</courses>

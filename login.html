@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duligo - Log in</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2358cc02'/></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
+           background: linear-gradient(135deg, #58cc02 0%, #1cb0f6 100%); }
+    .login-card { background: var(--bg-card); border-radius: var(--radius-xl); width: 100%; max-width: 440px;
+                  padding: 32px 28px; box-shadow: var(--shadow-elevation); border: 1.5px solid var(--border-subtle); }
+    .login-card input { padding: 12px 16px; border-radius: var(--radius-lg); border: 2px solid var(--border-subtle);
+                        background: var(--bg-card); font-weight: 700; color: var(--text-primary); width: 100%; }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 13px; font-weight: 800; color: var(--text-secondary); }
+    .demo { cursor: pointer; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div style="text-align:center; margin-bottom:20px;">
+      <div style="font-size:52px;">🦉</div>
+      <h1 id="title" style="font-size:26px; font-weight:900;">Welcome Back to Duligo</h1>
+      <p style="color:var(--text-secondary); font-size:14px; font-weight:600;">Log in to save your streak, XP &amp; lessons.</p>
+    </div>
+
+    <div style="display:flex; gap:8px; margin-bottom:20px; border-bottom:2px solid var(--border-subtle); padding-bottom:8px;">
+      <button type="button" class="btn-3d btn-sm btn-blue" id="tab-login" style="flex:1;">Log In</button>
+      <button type="button" class="btn-3d btn-sm btn-outline" id="tab-signup" style="flex:1;">Create Account</button>
+    </div>
+
+    <form id="form" style="display:flex; flex-direction:column; gap:14px;">
+      <div class="field" id="name-group" style="display:none;">
+        <label for="name">Full Name</label>
+        <input id="name" type="text" placeholder="Enter your name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Username" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="••••••••" autocomplete="current-password" required>
+      </div>
+      <div id="error" role="alert" style="display:none; background:#fee2e2; color:#b91c1c; border:2px solid #fca5a5; border-radius:var(--radius-lg); padding:10px 14px; font-size:13px; font-weight:800;"></div>
+      <button type="submit" class="btn-3d btn-green btn-full btn-lg" id="submit">Log In</button>
+    </form>
+
+    <div style="margin-top:22px; padding-top:16px; border-top:2px solid var(--border-subtle);">
+      <div style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--text-muted); text-align:center; margin-bottom:10px;">Demo accounts (tap to fill)</div>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div class="card-3d card-hoverable demo" data-user="purnika"><span>🦉 <b>Purnika</b></span><span class="badge-pill badge-streak" style="font-size:11px;">purnika / duligo123</span></div>
+        <div class="card-3d card-hoverable demo" data-user="alex"><span>🌟 <b>Alex</b></span><span class="badge-pill badge-gem" style="font-size:11px;">alex / duligo123</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth-service.js"></script>
+  <script>
+    try { document.documentElement.setAttribute('data-theme', localStorage.getItem('duligo_theme') || 'light'); } catch (e) {}
+    // Already logged in this session -> straight to the app
+    if (window.authService.getSession()) location.replace('index.html');
+
+    let mode = 'login';
+    const $ = id => document.getElementById(id);
+    const showError = m => { $('error').textContent = m || ''; $('error').style.display = m ? 'block' : 'none'; };
+    function setMode(m) {
+      mode = m; showError('');
+      $('tab-login').className = 'btn-3d btn-sm ' + (m === 'login' ? 'btn-blue' : 'btn-outline');
+      $('tab-signup').className = 'btn-3d btn-sm ' + (m === 'signup' ? 'btn-green' : 'btn-outline');
+      $('name-group').style.display = m === 'signup' ? 'flex' : 'none';
+      $('submit').textContent = m === 'signup' ? 'Create Free Account' : 'Log In';
+      $('title').textContent = m === 'signup' ? 'Create Your Free Account' : 'Welcome Back to Duligo';
+    }
+    $('tab-login').onclick = () => setMode('login');
+    $('tab-signup').onclick = () => setMode('signup');
+    document.querySelectorAll('.demo').forEach(el => el.onclick = () => {
+      setMode('login'); $('username').value = el.dataset.user; $('password').value = 'duligo123';
+    });
+    $('form').addEventListener('submit', e => {
+      e.preventDefault();
+      const u = $('username').value, p = $('password').value;
+      const r = mode === 'signup' ? authService.signUp($('name').value, u, p) : authService.logIn(u, p);
+      if (!r.ok) return showError(r.error);
+      location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>

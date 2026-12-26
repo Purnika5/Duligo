@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shop>
+  <category name="Power-Ups">
+    <item id="streak_freeze" name="Streak Freeze" icon="🧊" price="200" currency="gems">
+      <description>Allows your streak to remain active for one full day of inactivity.</description>
+      <type>consumable</type>
+      <maxHold>2</maxHold>
+    </item>
+    <item id="heart_refill" name="Heart Refill" icon="❤️" price="100" currency="gems">
+      <description>Instantly replenish all 5 of your hearts so you never have to pause learning.</description>
+      <type>instant</type>
+    </item>
+    <item id="double_or_nothing" name="Double or Nothing" icon="💎" price="50" currency="gems">
+      <description>Maintain a 7-day streak to double your 50 gem wager into 100 gems!</description>
+      <type>wager</type>
+    </item>
+  </category>
+
+  <category name="Outfits &amp; Style">
+    <item id="outfit_golden" name="Royal Golden Crown" icon="👑" price="400" currency="gems">
+      <description>Dress up Duli the mascot in a radiant royal crown and gold trim.</description>
+      <type>cosmetic</type>
+    </item>
+    <item id="outfit_super" name="Super Owl Cape" icon="🦸" price="350" currency="gems">
+      <description>Give Duli a heroic fluttering cape that glows during lesson streaks.</description>
+      <type>cosmetic</type>
+    </item>
+  </category>
+</shop>

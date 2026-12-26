@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <daily resetHours="18">
+    <quest id="q_xp" type="xp" title="Earn 30 XP" description="Gain experience points by finishing lessons" target="30" rewardGems="15" icon="⚡" />
+    <quest id="q_lessons" type="lessons" title="Complete 2 Lessons" description="Finish any two interactive lesson modules" target="2" rewardGems="20" icon="📚" />
+    <quest id="q_accuracy" type="accuracy" title="Score 90% or Higher" description="Demonstrate precision with high accuracy in a lesson" target="1" rewardGems="25" icon="🎯" />
+    <quest id="q_listening" type="listening" title="Complete 1 Listening Exercise" description="Practice your ear with native audio phrases" target="1" rewardGems="10" icon="🎧" />
+  </daily>
+</quests>
